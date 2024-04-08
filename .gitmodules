@@ -1,0 +1,6 @@
+[submodule "jctoken/lib/forge-std"]
+	path = jctoken/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "mtoken/lib/forge-std"]
+	path = mtoken/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
